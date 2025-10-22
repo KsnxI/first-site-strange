@@ -1,0 +1,135 @@
+
+@import url('https://fonts.googleapis.com/css2?family=BBH+Sans+Bartle&display=swap');
+body{
+    background-color: rgb(246, 210, 224);
+    background-image: radial-gradient(circle, rgb(250, 168, 221), rgb(148, 233, 226));
+    height: 800;
+
+    background-repeat: no-repeat;
+}
+
+h1{
+    text-transform: lowercase;
+    text-decoration: underline dotted red ;
+
+}
+
+h2{
+    text-align: center;
+     font-family: "BBH Sans Bartle", sans-serif;
+    word-spacing: 200px;
+    letter-spacing: 5px;
+    text-decoration:line-through wavy white;
+    /* text-decoration:line-through;
+    text-decoration: underline; */
+}
+    
+
+/* div{
+    background-color: aquamarine;
+    width: 500px;
+    height: 500px;
+    border: 2px dashed rgb(0, 202, 178);
+ 
+} */
+#d2{
+    background-color: rgb(235, 136, 136);
+     width: 500px;
+    height: 500px;
+    border: 2px dashed rgb(249, 21, 0);
+
+} 
+#d3{
+    background-color: rgb(209, 235, 136);
+     width: 500px;
+    height: 500px;
+    border: 2px dashed rgb(238, 255, 0);
+
+} 
+#d4{
+    background-color: rgb(136, 235, 154);
+     width: 500px;
+    height: 500px;
+    border: 2px dashed rgb(0, 249, 0);
+
+} 
+table, tr,td,th{
+    border: 2px solid black;
+    border-collapse: collapse;
+
+}
+td{
+    background-color: pink;
+}
+thead, th{
+    background-color: aliceblue;
+}
+
+tfoot #foot{
+    background-color: aliceblue;
+}
+tbody, th{
+    background-color: aliceblue;
+}
+#model{
+    background-color: aliceblue;
+}
+
+p{
+    border: 10px ridge  rgb(193, 30, 30);
+    padding-top: 20px;
+    padding-bottom: 30px;
+    margin-top: 50px;
+    margin-left: 20px;
+    border-radius: 10px;
+    width: 100px;
+    height: 100px;
+    box-shadow: 10px 10px 30px 0px rgba(0,0,0,0.75);
+} 
+h1{
+    text-shadow: 10px 10px 5px rgb(203, 11, 11);
+    opacity: 0.5;
+}
+
+.one{
+    align-self: center;
+    order: 3;
+}
+.two{
+    order: 1;
+}
+.three{
+    order:2
+}
+
+
+div{
+    width: 300;
+    height: 300;
+    background-color: chartreuse;
+}
+
+p{
+    font-size: 20px;
+}
+
+@media screen and(max-width: 376px){
+    .container{
+        flex-direction: column;
+    }
+
+}
+
+
+.container{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    font-size: 30px;
+}
+.element{
+    width: 400px;
+    height: 400px;
+    background-color: aquamarine;
+
+}
